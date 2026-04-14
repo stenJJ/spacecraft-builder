@@ -1,4 +1,4 @@
-import SpacecraftBuilder from "./SpacecraftBuilder";
+import SpacecraftBuilder from "./SpacecraftBuilder.jsx";
 
 function App() {
   return <SpacecraftBuilder />;
